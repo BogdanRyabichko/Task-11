@@ -108,6 +108,10 @@ class SettingsStore {
 
 ---
 
+![Скриншот блока 1 — задания 1–10](https://github.com/user-attachments/assets/becb5a1c-1ca2-4c96-bef0-fecef1b0a20d)
+
+---
+
 ## Блок 2. Монорепозитории и Git-пакеты (11–20)
 
 ### 11. Структура монорепозитория
@@ -219,6 +223,10 @@ dependency_overrides:
       ref: 0123456789abcdef0123456789abcdef01234567
 ```
 SHA должен существовать в репозитории. После override выполнить тесты обоих модулей.
+
+---
+
+![Скриншот блока 2 — задания 11–20](https://github.com/user-attachments/assets/a20b8bd7-269a-4fd2-9d66-a08c6690df26)
 
 ---
 
@@ -335,6 +343,10 @@ dart run build_runner build --delete-conflicting-outputs
 git diff --exit-code
 ```
 Ненулевой код завершения `git diff` означает, что генерация изменила отслеживаемые файлы. CI должен завершить job ошибкой и попросить обновить generated-файлы.
+
+---
+
+![Скриншот блока 3 — задания 21–30](https://github.com/user-attachments/assets/00ff399e-7268-4526-98c7-942635a5b706)
 
 ---
 
